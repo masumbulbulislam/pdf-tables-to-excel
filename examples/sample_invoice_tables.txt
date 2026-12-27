@@ -1,0 +1,16 @@
+# Invoices_Q4
+
+| Item Description | Qty | Unit Price | Line Total | Tax Rate |
+|---|---|---|---|---|
+| Web Platform Maintenance | 2 | $1,250.00 | $2,500.00 | 18% |
+| Automated Reporting Pipeline | 1 | $890.50 | $890.50 | 18% |
+| Cloud Server Hardening | 3 | $420.00 | $1,260.00 | 0% |
+| Legacy Credit Adjustment | 1 | ($150.00) | ($150.00) | 0% |
+
+# Regional_Disbursements
+
+| Vendor | Region | Amount | Status |
+|---|---|---|---|
+| Northstar Hosting | India | ₹18,500 | Paid |
+| BlueRidge CDN | Global | €240.75 | Paid |
+| Harbor Logistics | UK | £610.00 | Pending |
